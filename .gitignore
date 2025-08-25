@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files (large datasets - keep them local)
+*.csv
+*.tsv
+*.gz
+*.zip
+*.hdf5
+
+# Model files
+*.pkl
+*.joblib
+*.sav
