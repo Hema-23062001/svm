@@ -15,20 +15,6 @@ It includes:
 
 ---
 
-## 🚀 Installation & Setup
-Clone the repository:
-```bash
-git clone https://github.com/your-username/SVM-Higgs.git
-cd SVM-Higgs
-```
-
-Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
----
-
 ## 📊 Results
 - **Linear SVM** achieved ~0.69 F1-score  
 - **Custom Kernel SVM** achieved the best performance with AUC ~0.55  
@@ -44,5 +30,5 @@ pip install -r requirements.txt
 ---
 
 ## 👤 Author
-- Your Name  
+- Hema R
 - [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
